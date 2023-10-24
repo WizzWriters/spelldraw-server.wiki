@@ -1,5 +1,3 @@
-# Developing tips with VS Code and Docker
-
 ## Dev Containers extension
 
 When using docker the exact node environment used in our project is installed only inside the container. That's why the easiest way to get working IntelliSense and autocompletion is by using the VS Code [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension.
